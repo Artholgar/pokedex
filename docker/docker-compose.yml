@@ -1,0 +1,9 @@
+services:
+  pokedex:
+    image: node:24
+    working_dir: /app
+    volumes:
+      - ../node:/app
+    ports:
+      - "4321:4321"
+    command: "npm run dev"
